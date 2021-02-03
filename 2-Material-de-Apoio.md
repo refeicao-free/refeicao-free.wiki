@@ -20,7 +20,7 @@ ABV = ((( OG - FG) x 1.05) / FG) / 0.79
 
 ABV tem sido usado por vários países para definir políticas publicas sobre a venda de bebidas alcóolicas. Em alguns casos se uma bebida estiver sendo registrada como high-point isso significa que a cerveja em questão está com os níveis de álcool acima do permitido para vendas em supermercados ou em outros lugares comuns. Tendo a sua venda permitida apenas em lugares especializados.
 
-
+As cervejas normalmente variam seu ABV entre 3% a 13%, sendo que valores acima de 4% normalmente são vistas como hight-point.
 
 #### 2.2.1.2 - International Bittering Unit (IBU)
 
@@ -30,3 +30,5 @@ TESTE
 
 - [ABV and IBU explained](https://shorecraftbeer.com/abv-and-ibu-explained/)
 - [Alcohol by Volume (ABV) in Beer](https://www.thespruceeats.com/alcohol-by-volume-353204)
+- [Homebrewing Basics: What's the Original Gravity of Beer?](https://www.thespruceeats.com/original-gravity-of-beer-353235) - Calculate the OG of Your Brew
+- [Beer Styles – IBU Chart Graph (Bitterness Range)](https://www.brewersfriend.com/2009/01/24/beer-styles-ibu-chart-graph-bitterness-range/)
