@@ -12,7 +12,15 @@ Para poder trabalhar com esse módulo você precisa ter noção dos conceitos b�
 
 #### 2.2.1.1 - Alcohol by Volume (ABV) in Beer
 
-TESTE
+Álcool por volume é uma medida usada para analisar a força da bebida alcóolica, esse é o método usado mundialmente. Ele normalmente é medido através do uso de hidrômetros ou equipamentos similares. Eles tem como objetivo comparar a densidade da água com a densidade da bebida antes e depois da fermentação. Na primeira vez eles servem pra medir o quanto de açúcar existe dentro da bebida. O resultado dessa medida é chamada de Gravidade e pode existem 3 tipos: Original (OG), Especifico (SG) e Final (FG). O calculo usado para definir o ABV será demonstrado a seguir:
+
+```default
+ABV = ((( OG - FG) x 1.05) / FG) / 0.79
+```
+
+ABV tem sido usado por vários países para definir políticas publicas sobre a venda de bebidas alcóolicas. Em alguns casos se uma bebida estiver sendo registrada como high-point isso significa que a cerveja em questão está com os níveis de álcool acima do permitido para vendas em supermercados ou em outros lugares comuns. Tendo a sua venda permitida apenas em lugares especializados.
+
+
 
 #### 2.2.1.2 - International Bittering Unit (IBU)
 
