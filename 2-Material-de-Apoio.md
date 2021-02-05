@@ -24,7 +24,7 @@ As cervejas normalmente variam seu ABV entre 3% a 13%, sendo que valores acima d
 
 #### 2.2.1.2 - International Bittering Unit (IBU)
 
-TESTE
+O IBU se refere principalmente 
 
 #### 2.2.2.3 - EBC/SRM
 
